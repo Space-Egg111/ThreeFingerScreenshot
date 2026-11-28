@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Three-Finger Screenshot</string>
+    <string name="xposed_description">System-wide three-finger swipe down screenshot gesture for LineageOS (Android 15–17)</string>
+</resources>
